@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Agent Sheet Gallery — 10 ready AI agents</title>
+<title>Agent Sheet Gallery â€” 10 ready AI agents</title>
 <meta name="description" content="10 ready AI agent sheets, one per area (clinic, store, accounting, school, real estate, law, restaurant, nonprofit, salon, agency), from level N0 to N4. Open, tweak and use.">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/7pa/galeria/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/7pa/galeria/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/7pa/galeria/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -34,7 +34,7 @@
   nav .wrap{display:flex;align-items:center;gap:14px;height:60px}
   nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;color:var(--amb);white-space:nowrap}
   nav .sep{color:var(--mut);opacity:.45}
-  nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .ARCKHÉ{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
   nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
   nav .clubpro{display:inline-flex;align-items:center;gap:6px}
   nav .links{margin-left:auto;display:flex;align-items:center;gap:16px;font-size:.9rem}
@@ -77,24 +77,24 @@
 <body>
 
 <nav><div class="wrap">
-  <a class="brand" href="../../en/">🧭 <span class="nm">Agent Sheet</span></a>
+  <a class="brand" href="../../en/">ðŸ§­ <span class="nm">Agent Sheet</span></a>
   <span class="sep">|</span>
   <span class="clubpro">
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a class="ARCKHÉ" href="https://ARCKHÉ AI" target="_blank" rel="noopener">ARCKHÉ AI</a>
     <span class="sep">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="pro" href="https://ARCKHÉ.pro" target="_blank" rel="noopener">PRO</a>
   </span>
   <div class="links">
     <a class="sec" href="../../guia/en/">The 7 principles</a>
-    <a class="sec" href="https://inematds.github.io/7pa-segredo/en/">The secret</a>
+    <a class="sec" href="https://linnoff88-dev.github.io/ secret</a>
     <span class="lang"><a href="../">PT</a><a class="on" href="./">EN</a><a href="../es/">ES</a></span>
-    <button class="tgl" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">🌙</button>
+    <button class="tgl" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">ðŸŒ™</button>
     <a class="btn" href="../../en/">Build mine</a>
   </div>
 </div></nav>
 
 <header class="hero"><div class="wrap">
-  <span class="chip">Gallery · ready sheets</span>
+  <span class="chip">Gallery Â· ready sheets</span>
   <h1>10 ready AI agents. <span class="amb">Pick the one closest to you.</span></h1>
   <p>Each sheet already answers the 7 questions for a different area, from level N0 to N4. Open it in the Agent Sheet, swap in what's specific to your business, and walk away with the instruction, the tests and the checklist.</p>
   <div class="filters" id="filters"></div>
@@ -108,11 +108,11 @@
 <section class="cta"><div class="wrap">
   <h2>Didn't find your area?</h2>
   <p>Start from scratch. It's 7 questions and about 5 minutes.</p>
-  <a class="btn" href="../../en/">🧭 Build my sheet</a>
+  <a class="btn" href="../../en/">ðŸ§­ Build my sheet</a>
 </div></section>
 
 <footer><div class="wrap">
-  Gallery of the <a href="../../en/">Agent Sheet</a> · <a href="../../guia/en/">7 Principles of AI Agent Management</a> · <a href="https://inema.club">INEMA.CLUB</a>
+  Gallery of the <a href="../../en/">Agent Sheet</a> Â· <a href="../../guia/en/">7 Principles of AI Agent Management</a> Â· <a href="https://ARCKHÉ AI">ARCKHÉ AI</a>
 </div></footer>
 
 <script src="../../data/presets.en.js"></script>
@@ -150,13 +150,13 @@ function renderGrid(){
       '<div class="why">'+esc(L.why)+'</div>'+
       '<div><div class="lbl">'+T.never+'</div><ul>'+pr.map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ul></div>'+
       '<div><div class="lbl">'+T.calls+'</div><ul>'+ch.map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ul></div>'+
-      '<div class="acts"><a class="btn" href="../../en/?preset='+k+'">'+T.open+' →</a></div></article>';
+      '<div class="acts"><a class="btn" href="../../en/?preset='+k+'">'+T.open+' â†’</a></div></article>';
   }).join('');
 }
 renderFilters(); renderGrid();
 var b=document.body, t=document.getElementById('themeToggle');
-try{ if(localStorage.getItem('7pa-theme')==='light'){ b.classList.add('light'); t.textContent='☀️'; } }catch(e){}
-t.addEventListener('click',function(){ var l=b.classList.toggle('light'); t.textContent=l?'☀️':'🌙'; try{localStorage.setItem('7pa-theme',l?'light':'dark');}catch(e){} });
+try{ if(localStorage.getItem('7pa-theme')==='light'){ b.classList.add('light'); t.textContent='â˜€ï¸'; } }catch(e){}
+t.addEventListener('click',function(){ var l=b.classList.toggle('light'); t.textContent=l?'â˜€ï¸':'ðŸŒ™'; try{localStorage.setItem('7pa-theme',l?'light':'dark');}catch(e){} });
 })();
 </script>
 </body>

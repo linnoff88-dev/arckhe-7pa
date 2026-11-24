@@ -1,4 +1,4 @@
-﻿# ðŸ§­ 7PA â€” Os 7 PrincÃ­pios da GestÃ£o de Agentes de IA
+# ðŸ§­ 7PA â€” Os 7 PrincÃ­pios da GestÃ£o de Agentes de IA
 
 <div align="center">
   <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
@@ -6,21 +6,21 @@
 </div>
 
 
-[![Ficha do Agente â€” 7 perguntas, seu agente de IA pronto e bem gerido](guia/assets/banner.jpg)](https://inematds.github.io/7pa/guia/)
+[![Ficha do Agente â€” 7 perguntas, seu agente de IA pronto e bem gerido](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/
 
 > **NÃ£o basta criar agentes. Ã‰ preciso gerenciÃ¡-los.**
 > Responda 7 perguntas e seu agente de IA sai pronto: instruÃ§Ã£o, nÃ­vel de autonomia calculado, testes e checklist de supervisÃ£o.
 
 | | PortuguÃªs | English | EspaÃ±ol |
 |---|---|---|---|
-| ðŸ§­ **Ficha do Agente** (a ferramenta) | [abrir](https://inematds.github.io/7pa/) | [open](https://inematds.github.io/7pa/en/) | [abrir](https://inematds.github.io/7pa/es/) |
-| ðŸ“š **Galeria** (10 fichas prontas) | [ver](https://inematds.github.io/7pa/galeria/) | [view](https://inematds.github.io/7pa/galeria/en/) | [ver](https://inematds.github.io/7pa/galeria/es/) |
-| ðŸ“– **Guia** (o conteÃºdo explicado) | [ler](https://inematds.github.io/7pa/guia/) | [read](https://inematds.github.io/7pa/guia/en/) | [leer](https://inematds.github.io/7pa/guia/es/) |
-| ðŸ”“ **O segredo revelado** | [revelar](https://inematds.github.io/7pa-segredo/) | [reveal](https://inematds.github.io/7pa-segredo/en/) | [revelar](https://inematds.github.io/7pa-segredo/es/) |
+| ðŸ§­ **Ficha do Agente** (a ferramenta) | [abrir](https://linnoff88-dev.github.io/ | [open](https://linnoff88-dev.github.io/ | [abrir](https://linnoff88-dev.github.io/ |
+| ðŸ“š **Galeria** (10 fichas prontas) | [ver](https://linnoff88-dev.github.io/ | [view](https://linnoff88-dev.github.io/ | [ver](https://linnoff88-dev.github.io/ |
+| ðŸ“– **Guia** (o conteÃºdo explicado) | [ler](https://linnoff88-dev.github.io/ | [read](https://linnoff88-dev.github.io/ | [leer](https://linnoff88-dev.github.io/ |
+| ðŸ”“ **O segredo revelado** | [revelar](https://linnoff88-dev.github.io/ | [reveal](https://linnoff88-dev.github.io/ | [revelar](https://linnoff88-dev.github.io/ |
 
 ## ðŸ“– Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/7pa/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/
 
 ---
 
@@ -76,7 +76,7 @@ A nova disciplina nÃ£o Ã© "usar IA". Ã‰ **GestÃ£o de Agentes de IA**.
 
 ### 5. Como aplicar em 5 minutos
 
-1. Abra a **[Ficha do Agente](https://inematds.github.io/7pa/)** e escolha um exemplo (clÃ­nica, loja, escritÃ³rio contÃ¡bil, professor) ou comece em branco.
+1. Abra a **[Ficha do Agente](https://linnoff88-dev.github.io/ e escolha um exemplo (clÃ­nica, loja, escritÃ³rio contÃ¡bil, professor) ou comece em branco.
 2. Responda as 7 perguntas, uma por tela.
 3. Receba o pacote: **Ficha**, **InstruÃ§Ã£o pronta** (pra colar no ChatGPT/Claude/Gemini), **3 testes** e **Checklist** de supervisÃ£o, com o nÃ­vel de autonomia calculado.
 4. Rode os 3 testes antes de confiar. Use **âœ¨ Refinar com IA** pra lapidar.
@@ -86,7 +86,7 @@ Prefere conversar? Use o **[prompt entrevistador](prompts/entrevistador.md)**: c
 
 ### 6. Galeria: 10 fichas prontas
 
-Uma ficha por Ã¡rea, cobrindo todos os nÃ­veis. Abra, troque o que for do seu negÃ³cio e use. â†’ **[galeria](https://inematds.github.io/7pa/galeria/)**
+Uma ficha por Ã¡rea, cobrindo todos os nÃ­veis. Abra, troque o que for do seu negÃ³cio e use. â†’ **[galeria](https://linnoff88-dev.github.io/
 
 | Ãrea | Agente | NÃ­vel |
 |---|---|---|
@@ -109,7 +109,7 @@ Pra quem trabalha no terminal. Ela faz a entrevista das 7 perguntas, calcula o n
 
 ```bash
 # instalar
-git clone https://github.com/inematds/7pa.git
+git clone https://github.com/linnoff88-dev/7pa.git
 ln -s "$PWD/7pa/skill/ficha-agente" ~/.claude/skills/ficha-agente
 
 # usar
@@ -119,7 +119,7 @@ ln -s "$PWD/7pa/skill/ficha-agente" ~/.claude/skills/ficha-agente
 
 ### ðŸ”“ O segredo
 
-Afinal, o que sÃ£o esses textos? Tem uma leitura por trÃ¡s do relatÃ³rio, da anÃ¡lise e do infogrÃ¡fico, e ela muda tudo. â†’ **[inematds.github.io/7pa-segredo](https://inematds.github.io/7pa-segredo/)**
+Afinal, o que sÃ£o esses textos? Tem uma leitura por trÃ¡s do relatÃ³rio, da anÃ¡lise e do infogrÃ¡fico, e ela muda tudo. â†’ **[linnoff88-dev.github.io/
 
 ---
 
@@ -135,7 +135,7 @@ data/presets.*.js       # as 10 fichas prontas, por idioma
 skill/ficha-agente/     # skill do Claude Code (/ficha-agente)
 prompts/entrevistador.md# versÃ£o "conversa" pra colar no ChatGPT/Claude
 conteudo/               # material original: relatÃ³rio, anÃ¡lise, 7 princÃ­pios
-capa/capa.png           # capa do catÃ¡logo INEMA
+capa/capa.png           # capa do catÃ¡logo ARCKHÉ
 PLANO.md                # plano de produto
 ```
 
@@ -143,7 +143,7 @@ Nada Ã© enviado a servidor: as respostas ficam sÃ³ no navegador de quem usa.
 
 ---
 
-[INEMA.CLUB](https://inema.club) Â· [INEMA.PRO](https://inema.pro)
+[ARCKHÉ AI](https://ARCKHÉ AI) Â· [ARCKHÉ.PRO](https://ARCKHÉ.pro)
 
 ---
 
