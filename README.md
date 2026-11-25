@@ -1,4 +1,4 @@
-# ðŸ§­ 7PA â€” Os 7 PrincÃ­pios da GestÃ£o de Agentes de IA
+# ê°Å¸Â§Â­ 7PA ê¢â¬â Os 7 PrincêÂ­pios da GestêÂ£o de Agentes de IA
 
 <div align="center">
   <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
@@ -6,106 +6,106 @@
 </div>
 
 
-[![Ficha do Agente â€” 7 perguntas, seu agente de IA pronto e bem gerido](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/
+[![Ficha do Agente ê¢â¬â 7 perguntas, seu agente de IA pronto e bem gerido](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/
 
-> **NÃ£o basta criar agentes. Ã‰ preciso gerenciÃ¡-los.**
-> Responda 7 perguntas e seu agente de IA sai pronto: instruÃ§Ã£o, nÃ­vel de autonomia calculado, testes e checklist de supervisÃ£o.
+> **NêÂ£o basta criar agentes. êâ° preciso gerenciêÂ¡-los.**
+> Responda 7 perguntas e seu agente de IA sai pronto: instruêÂ§êÂ£o, nêÂ­vel de autonomia calculado, testes e checklist de supervisêÂ£o.
 
-| | PortuguÃªs | English | EspaÃ±ol |
+| | PortuguêÂªs | English | EspaêÂ±ol |
 |---|---|---|---|
-| ðŸ§­ **Ficha do Agente** (a ferramenta) | [abrir](https://linnoff88-dev.github.io/ | [open](https://linnoff88-dev.github.io/ | [abrir](https://linnoff88-dev.github.io/ |
-| ðŸ“š **Galeria** (10 fichas prontas) | [ver](https://linnoff88-dev.github.io/ | [view](https://linnoff88-dev.github.io/ | [ver](https://linnoff88-dev.github.io/ |
-| ðŸ“– **Guia** (o conteÃºdo explicado) | [ler](https://linnoff88-dev.github.io/ | [read](https://linnoff88-dev.github.io/ | [leer](https://linnoff88-dev.github.io/ |
-| ðŸ”“ **O segredo revelado** | [revelar](https://linnoff88-dev.github.io/ | [reveal](https://linnoff88-dev.github.io/ | [revelar](https://linnoff88-dev.github.io/ |
+| ê°Å¸Â§Â­ **Ficha do Agente** (a ferramenta) | [abrir](https://linnoff88-dev.github.io/ | [open](https://linnoff88-dev.github.io/ | [abrir](https://linnoff88-dev.github.io/ |
+| ê°Å¸âÅ¡ **Galeria** (10 fichas prontas) | [ver](https://linnoff88-dev.github.io/ | [view](https://linnoff88-dev.github.io/ | [ver](https://linnoff88-dev.github.io/ |
+| ê°Å¸ââ **Guia** (o conteêÂºdo explicado) | [ler](https://linnoff88-dev.github.io/ | [read](https://linnoff88-dev.github.io/ | [leer](https://linnoff88-dev.github.io/ |
+| ê°Å¸ââ **O segredo revelado** | [revelar](https://linnoff88-dev.github.io/ | [reveal](https://linnoff88-dev.github.io/ | [revelar](https://linnoff88-dev.github.io/ |
 
-## ðŸ“– Guia de uso
+## ê°Å¸ââ Guia de uso
 
 Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/
 
 ---
 
-## O conteÃºdo, direto ao ponto
+## O conteêÂºdo, direto ao ponto
 
 ### 1. A virada
 
-A IA deixou de ser sÃ³ ferramenta de perguntas e respostas. Agora ela interpreta o que vocÃª quer, busca informaÃ§Ã£o, executa tarefas e entrega resultado, com mais ou menos liberdade. Isso muda o seu papel:
+A IA deixou de ser sêÂ³ ferramenta de perguntas e respostas. Agora ela interpreta o que vocêÂª quer, busca informaêÂ§êÂ£o, executa tarefas e entrega resultado, com mais ou menos liberdade. Isso muda o seu papel:
 
-- **Antes:** VocÃª â†’ executa o processo â†’ resultado
-- **Agora:** VocÃª â†’ define a intenÃ§Ã£o â†’ organiza o contexto â†’ delega â†’ supervisiona â†’ avalia
+- **Antes:** VocêÂª ê¢â â executa o processo ê¢â â resultado
+- **Agora:** VocêÂª ê¢â â define a intenêÂ§êÂ£o ê¢â â organiza o contexto ê¢â â delega ê¢â â supervisiona ê¢â â avalia
 
-VocÃª sai de "fazer a tarefa" e passa a **gerenciar o sistema que faz a tarefa**.
+VocêÂª sai de "fazer a tarefa" e passa a **gerenciar o sistema que faz a tarefa**.
 
-### 2. Os 7 princÃ­pios (e a pergunta que cada um responde)
+### 2. Os 7 princêÂ­pios (e a pergunta que cada um responde)
 
-| # | PrincÃ­pio | A pergunta de todo dia | Em uma frase |
+| # | PrincêÂ­pio | A pergunta de todo dia | Em uma frase |
 |---|---|---|---|
-| 1 | **IntenÃ§Ã£o** | O que vocÃª quer tirar da sua mÃ£o, e por quÃª? | Antes de delegar, defina o propÃ³sito. |
-| 2 | **Contexto** | O que vocÃª explicaria no 1Âº dia a um recÃ©m-contratado? | O menor contexto capaz da melhor decisÃ£o. |
-| 3 | **Dados confiÃ¡veis** | De onde vem a informaÃ§Ã£o certa? Quem manda quando duas fontes discordam? | Nenhum agente Ã© melhor que seus dados. |
-| 4 | **CritÃ©rio de sucesso** | Como Ã© um dia em que isso ficou perfeito? | Toda delegaÃ§Ã£o precisa de sucesso definido. |
-| 5 | **Autonomia com limites** | O que ele nunca pode fazer sozinho? | Autonomia cresce com evidÃªncia e controle. |
-| 6 | **ObservaÃ§Ã£o e avaliaÃ§Ã£o** | O que vocÃª quer ver pra saber se estÃ¡ indo bem? | O que nÃ£o Ã© observado nÃ£o melhora. |
-| 7 | **SupervisÃ£o humana** | Quando ele te chama? Quando vocÃª revisa? | Agentes ampliam; nÃ£o eliminam o julgamento. |
+| 1 | **IntenêÂ§êÂ£o** | O que vocêÂª quer tirar da sua mêÂ£o, e por quêÂª? | Antes de delegar, defina o propêÂ³sito. |
+| 2 | **Contexto** | O que vocêÂª explicaria no 1êÂº dia a um recêÂ©m-contratado? | O menor contexto capaz da melhor decisêÂ£o. |
+| 3 | **Dados confiêÂ¡veis** | De onde vem a informaêÂ§êÂ£o certa? Quem manda quando duas fontes discordam? | Nenhum agente êÂ© melhor que seus dados. |
+| 4 | **CritêÂ©rio de sucesso** | Como êÂ© um dia em que isso ficou perfeito? | Toda delegaêÂ§êÂ£o precisa de sucesso definido. |
+| 5 | **Autonomia com limites** | O que ele nunca pode fazer sozinho? | Autonomia cresce com evidêÂªncia e controle. |
+| 6 | **ObservaêÂ§êÂ£o e avaliaêÂ§êÂ£o** | O que vocêÂª quer ver pra saber se estêÂ¡ indo bem? | O que nêÂ£o êÂ© observado nêÂ£o melhora. |
+| 7 | **SupervisêÂ£o humana** | Quando ele te chama? Quando vocêÂª revisa? | Agentes ampliam; nêÂ£o eliminam o julgamento. |
 
-Ã‰ um **ciclo**: o que vocÃª aprende na supervisÃ£o (7) volta a ajustar a intenÃ§Ã£o (1). A soma Ã© **Pessoas + Processos + Agentes**.
+êâ° um **ciclo**: o que vocêÂª aprende na supervisêÂ£o (7) volta a ajustar a intenêÂ§êÂ£o (1). A soma êÂ© **Pessoas + Processos + Agentes**.
 
 ### 3. A escada da autonomia
 
-| NÃ­vel | Nome | O que ele pode |
+| NêÂ­vel | Nome | O que ele pode |
 |---|---|---|
-| N0 | Consulta | Responde e pesquisa. NÃ£o age. |
-| N1 | Recomenda | Prepara rascunhos e sugestÃµes. VocÃª decide. |
-| N2 | Prepara, vocÃª aprova | Deixa pronto; nada sai sem seu OK. |
+| N0 | Consulta | Responde e pesquisa. NêÂ£o age. |
+| N1 | Recomenda | Prepara rascunhos e sugestêÂµes. VocêÂª decide. |
+| N2 | Prepara, vocêÂª aprova | Deixa pronto; nada sai sem seu OK. |
 | N3 | Executa | Faz sozinho, dentro das regras, e presta contas. |
-| N4 | Gerencia processos | Toca um processo inteiro, com relatÃ³rios e alarmes. |
+| N4 | Gerencia processos | Toca um processo inteiro, com relatêÂ³rios e alarmes. |
 
-**A regra que a Ficha usa:** dinheiro, aÃ§Ã£o irreversÃ­vel ou gente de fora â†’ no mÃ¡ximo **N2**. Interno e reversÃ­vel â†’ pode chegar a **N3/N4**. Sem fonte oficial definida â†’ fica em **N1**.
+**A regra que a Ficha usa:** dinheiro, aêÂ§êÂ£o irreversêÂ­vel ou gente de fora ê¢â â no mêÂ¡ximo **N2**. Interno e reversêÂ­vel ê¢â â pode chegar a **N3/N4**. Sem fonte oficial definida ê¢â â fica em **N1**.
 
 ### 4. O que realmente importa (tirando o marketing)
 
-RelatÃ³rios sobre "a nova era dos agentes" tÃªm muita camada promocional. Depois do filtro, sobra:
+RelatêÂ³rios sobre "a nova era dos agentes" têÂªm muita camada promocional. Depois do filtro, sobra:
 
-1. **Dados confiÃ¡veis:** a organizaÃ§Ã£o decide qual informaÃ§Ã£o tem autoridade.
-2. **AutomaÃ§Ã£o por intenÃ§Ã£o:** vocÃª diz objetivo, contexto, restriÃ§Ãµes e critÃ©rios; o sistema escolhe parte do caminho.
-3. **Sucesso explÃ­cito:** o que Ã© bom, como medir, quando estÃ¡ pronto.
-4. **Limites:** permissÃµes, nÃ­veis, revisÃ£o humana, monitoramento.
-5. **O gargalo mudou:** o difÃ­cil agora Ã© definir intenÃ§Ã£o, criar contexto, organizar dados e avaliar.
-6. **Demo nÃ£o Ã© produÃ§Ã£o:** o que importa Ã© estabilidade, repetiÃ§Ã£o, seguranÃ§a e reaÃ§Ã£o ao inesperado.
+1. **Dados confiêÂ¡veis:** a organizaêÂ§êÂ£o decide qual informaêÂ§êÂ£o tem autoridade.
+2. **AutomaêÂ§êÂ£o por intenêÂ§êÂ£o:** vocêÂª diz objetivo, contexto, restriêÂ§êÂµes e critêÂ©rios; o sistema escolhe parte do caminho.
+3. **Sucesso explêÂ­cito:** o que êÂ© bom, como medir, quando estêÂ¡ pronto.
+4. **Limites:** permissêÂµes, nêÂ­veis, revisêÂ£o humana, monitoramento.
+5. **O gargalo mudou:** o difêÂ­cil agora êÂ© definir intenêÂ§êÂ£o, criar contexto, organizar dados e avaliar.
+6. **Demo nêÂ£o êÂ© produêÂ§êÂ£o:** o que importa êÂ© estabilidade, repetiêÂ§êÂ£o, seguranêÂ§a e reaêÂ§êÂ£o ao inesperado.
 
-A nova disciplina nÃ£o Ã© "usar IA". Ã‰ **GestÃ£o de Agentes de IA**.
+A nova disciplina nêÂ£o êÂ© "usar IA". êâ° **GestêÂ£o de Agentes de IA**.
 
 ### 5. Como aplicar em 5 minutos
 
-1. Abra a **[Ficha do Agente](https://linnoff88-dev.github.io/ e escolha um exemplo (clÃ­nica, loja, escritÃ³rio contÃ¡bil, professor) ou comece em branco.
+1. Abra a **[Ficha do Agente](https://linnoff88-dev.github.io/ e escolha um exemplo (clêÂ­nica, loja, escritêÂ³rio contêÂ¡bil, professor) ou comece em branco.
 2. Responda as 7 perguntas, uma por tela.
-3. Receba o pacote: **Ficha**, **InstruÃ§Ã£o pronta** (pra colar no ChatGPT/Claude/Gemini), **3 testes** e **Checklist** de supervisÃ£o, com o nÃ­vel de autonomia calculado.
-4. Rode os 3 testes antes de confiar. Use **âœ¨ Refinar com IA** pra lapidar.
+3. Receba o pacote: **Ficha**, **InstruêÂ§êÂ£o pronta** (pra colar no ChatGPT/Claude/Gemini), **3 testes** e **Checklist** de supervisêÂ£o, com o nêÂ­vel de autonomia calculado.
+4. Rode os 3 testes antes de confiar. Use **ê¢ÅÂ¨ Refinar com IA** pra lapidar.
 5. Supervisione: 2 min por dia, 10 min por semana.
 
-Prefere conversar? Use o **[prompt entrevistador](prompts/entrevistador.md)**: cole no ChatGPT/Claude e ele faz as 7 perguntas pra vocÃª.
+Prefere conversar? Use o **[prompt entrevistador](prompts/entrevistador.md)**: cole no ChatGPT/Claude e ele faz as 7 perguntas pra vocêÂª.
 
 ### 6. Galeria: 10 fichas prontas
 
-Uma ficha por Ã¡rea, cobrindo todos os nÃ­veis. Abra, troque o que for do seu negÃ³cio e use. â†’ **[galeria](https://linnoff88-dev.github.io/
+Uma ficha por êÂ¡rea, cobrindo todos os nêÂ­veis. Abra, troque o que for do seu negêÂ³cio e use. ê¢â â **[galeria](https://linnoff88-dev.github.io/
 
-| Ãrea | Agente | NÃ­vel |
+| êÂrea | Agente | NêÂ­vel |
 |---|---|---|
-| âš–ï¸ Advocacia | Pesquisador JurÃ­dico | N0 |
-| ðŸ“Š EscritÃ³rio contÃ¡bil | Organizador de Documentos | N1 |
-| ðŸŽ“ Professor | Assistente de CorreÃ§Ã£o | N1 |
-| ðŸ’‡ SalÃ£o de beleza | Criador de Posts | N1 |
-| ðŸ©º ClÃ­nica | Confirmador de Consultas | N2 |
-| ðŸ›ï¸ Loja | Atendente de Pedidos | N2 |
-| ðŸ  ImobiliÃ¡ria | Triador de Interessados | N2 |
-| ðŸ¤ ONG / Igreja | Coordenador de VoluntÃ¡rios | N2 |
-| ðŸ½ï¸ Restaurante | Controlador de Estoque | N3 |
-| ðŸ“ˆ AgÃªncia de marketing | Relator de Campanhas | N4 |
+| ê¢Å¡âê¯Â¸Â Advocacia | Pesquisador JurêÂ­dico | N0 |
+| ê°Å¸âÅ  EscritêÂ³rio contêÂ¡bil | Organizador de Documentos | N1 |
+| ê°Å¸Å½â Professor | Assistente de CorreêÂ§êÂ£o | N1 |
+| ê°Å¸ââ¡ SalêÂ£o de beleza | Criador de Posts | N1 |
+| ê°Å¸Â©Âº ClêÂ­nica | Confirmador de Consultas | N2 |
+| ê°Å¸âºÂê¯Â¸Â Loja | Atendente de Pedidos | N2 |
+| ê°Å¸ÂÂ  ImobiliêÂ¡ria | Triador de Interessados | N2 |
+| ê°Å¸Â¤Â ONG / Igreja | Coordenador de VoluntêÂ¡rios | N2 |
+| ê°Å¸ÂÂ½ê¯Â¸Â Restaurante | Controlador de Estoque | N3 |
+| ê°Å¸âË AgêÂªncia de marketing | Relator de Campanhas | N4 |
 
 Os dados ficam em `data/presets.{pt,en,es}.js`, usados pela Ficha e pela galeria. Link direto pra um exemplo: `?preset=<chave>` (ex.: `/7pa/?preset=restaurante`).
 
 ### 7. Skill `/ficha-agente` (Claude Code)
 
-Pra quem trabalha no terminal. Ela faz a entrevista das 7 perguntas, calcula o nÃ­vel pela mesma regra e grava um `AGENTE.md` com a ficha, a instruÃ§Ã£o pronta, os 3 testes, o checklist e uma tabela de registro de falhas. Se o agente for de cÃ³digo, sugere o modo de permissÃ£o equivalente (N0/N1 â†’ plano, N2 â†’ padrÃ£o com aprovaÃ§Ã£o, N3 â†’ aceitar ediÃ§Ãµes, N4 â†’ sÃ³ com hooks). TambÃ©m **audita** um prompt, `CLAUDE.md` ou `AGENTS.md` que vocÃª jÃ¡ usa, dando nota de 0 a 2 em cada princÃ­pio.
+Pra quem trabalha no terminal. Ela faz a entrevista das 7 perguntas, calcula o nêÂ­vel pela mesma regra e grava um `AGENTE.md` com a ficha, a instruêÂ§êÂ£o pronta, os 3 testes, o checklist e uma tabela de registro de falhas. Se o agente for de cêÂ³digo, sugere o modo de permissêÂ£o equivalente (N0/N1 ê¢â â plano, N2 ê¢â â padrêÂ£o com aprovaêÂ§êÂ£o, N3 ê¢â â aceitar ediêÂ§êÂµes, N4 ê¢â â sêÂ³ com hooks). TambêÂ©m **audita** um prompt, `CLAUDE.md` ou `AGENTS.md` que vocêÂª jêÂ¡ usa, dando nota de 0 a 2 em cada princêÂ­pio.
 
 ```bash
 # instalar
@@ -113,37 +113,37 @@ git clone https://github.com/linnoff88-dev/7pa.git
 ln -s "$PWD/7pa/skill/ficha-agente" ~/.claude/skills/ficha-agente
 
 # usar
-/ficha-agente quero delegar a confirmaÃ§Ã£o de consultas da minha clÃ­nica
+/ficha-agente quero delegar a confirmaêÂ§êÂ£o de consultas da minha clêÂ­nica
 /ficha-agente audita o meu CLAUDE.md
 ```
 
-### ðŸ”“ O segredo
+### ê°Å¸ââ O segredo
 
-Afinal, o que sÃ£o esses textos? Tem uma leitura por trÃ¡s do relatÃ³rio, da anÃ¡lise e do infogrÃ¡fico, e ela muda tudo. â†’ **[linnoff88-dev.github.io/
+Afinal, o que sêÂ£o esses textos? Tem uma leitura por trêÂ¡s do relatêÂ³rio, da anêÂ¡lise e do infogrêÂ¡fico, e ela muda tudo. ê¢â â **[linnoff88-dev.github.io/
 
 ---
 
-## Estrutura do repositÃ³rio
+## Estrutura do repositêÂ³rio
 
 ```text
-index.html              # Ficha do Agente (PT) â€” roda 100% no navegador, sem login
-en/ Â· es/               # Ficha do Agente em inglÃªs e espanhol
-guia/index.html         # o conteÃºdo explicado (PT) + guia/en/ + guia/es/
+index.html              # Ficha do Agente (PT) ê¢â¬â roda 100% no navegador, sem login
+en/ êÂ· es/               # Ficha do Agente em inglêÂªs e espanhol
+guia/index.html         # o conteêÂºdo explicado (PT) + guia/en/ + guia/es/
 guia/assets/            # banner e imagens
 galeria/                # galeria das 10 fichas (PT) + galeria/en/ + galeria/es/
 data/presets.*.js       # as 10 fichas prontas, por idioma
 skill/ficha-agente/     # skill do Claude Code (/ficha-agente)
-prompts/entrevistador.md# versÃ£o "conversa" pra colar no ChatGPT/Claude
-conteudo/               # material original: relatÃ³rio, anÃ¡lise, 7 princÃ­pios
-capa/capa.png           # capa do catÃ¡logo ARCKHÉ
+prompts/entrevistador.md# versêÂ£o "conversa" pra colar no ChatGPT/Claude
+conteudo/               # material original: relatêÂ³rio, anêÂ¡lise, 7 princêÂ­pios
+capa/capa.png           # capa do catêÂ¡logo ARCKHê
 PLANO.md                # plano de produto
 ```
 
-Nada Ã© enviado a servidor: as respostas ficam sÃ³ no navegador de quem usa.
+Nada êÂ© enviado a servidor: as respostas ficam sêÂ³ no navegador de quem usa.
 
 ---
 
-[ARCKHÉ AI](https://ARCKHÉ AI) Â· [ARCKHÉ.PRO](https://ARCKHÉ.pro)
+[ARCKHê AI](https://ARCKHê AI) êÂ· [ARCKHê.PRO](https://ARCKHê.pro)
 
 ---
 

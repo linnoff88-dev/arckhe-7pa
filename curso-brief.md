@@ -1,19 +1,19 @@
-﻿# Briefing â€” Curso "GestÃ£o de Agentes de IA: os 7 PrincÃ­pios" (formato v2)
+ï»¿# Briefing ê¢â¬â Curso "GestêÂ£o de Agentes de IA: os 7 PrincêÂ­pios" (formato v2)
 
 Material-fonte (tudo neste repo):
-- `conteudo/01_relatorio_nova_logica_agentes_ia.md` â€” a narrativa (a virada)
-- `conteudo/02_analise_o_que_realmente_importa.md` â€” o filtro crÃ­tico
-- `conteudo/03_7_principios_gestao_agentes_ia.md` â€” o mÃ©todo (7 princÃ­pios, N0â€“N4)
-- `guia/index.html` â€” tudo explicado em linguagem direta
-- `~/projetos/7pa-segredo/index.html` â€” as 5 revelaÃ§Ãµes (3 camadas, gestÃ£o de gente, agentes de cÃ³digo, clareza, ciclo)
-- `data/presets.pt.js` â€” 10 fichas prontas por Ã¡rea (casos prÃ¡ticos, N0 a N4)
-- `skill/ficha-agente/SKILL.md` â€” regra do nÃ­vel, modo auditoria, mapeamento pra modos de permissÃ£o
-- Ferramenta pra usar nos exercÃ­cios: https://linnoff88-dev.github.io/ Â· galeria: https://linnoff88-dev.github.io/
+- `conteudo/01_relatorio_nova_logica_agentes_ia.md` ê¢â¬â a narrativa (a virada)
+- `conteudo/02_analise_o_que_realmente_importa.md` ê¢â¬â o filtro crêÂ­tico
+- `conteudo/03_7_principios_gestao_agentes_ia.md` ê¢â¬â o mêÂ©todo (7 princêÂ­pios, N0ê¢â¬âN4)
+- `guia/index.html` ê¢â¬â tudo explicado em linguagem direta
+- `~/projetos/7pa-segredo/index.html` ê¢â¬â as 5 revelaêÂ§êÂµes (3 camadas, gestêÂ£o de gente, agentes de cêÂ³digo, clareza, ciclo)
+- `data/presets.pt.js` ê¢â¬â 10 fichas prontas por êÂ¡rea (casos prêÂ¡ticos, N0 a N4)
+- `skill/ficha-agente/SKILL.md` ê¢â¬â regra do nêÂ­vel, modo auditoria, mapeamento pra modos de permissêÂ£o
+- Ferramenta pra usar nos exercêÂ­cios: https://linnoff88-dev.github.io/ êÂ· galeria: https://linnoff88-dev.github.io/
 
 Proposta de trilhas (ajustar no /formato-curso-v2):
-1. **A virada** â€” da IA-ferramenta Ã  IA-equipe; o humano vira gestor; o que Ã© marketing e o que fica (filtro de relatÃ³rios).
-2. **Os 7 princÃ­pios na prÃ¡tica** â€” um mÃ³dulo por princÃ­pio, cada um termina preenchendo a pergunta correspondente na Ficha do Agente com um caso da galeria.
-3. **Autonomia e supervisÃ£o** â€” a escada N0â€“N4 e a regra de cÃ¡lculo; subir de nÃ­vel com evidÃªncia; checklist diÃ¡rio/semanal/mensal; registro de falhas.
-4. **O segredo e o prÃ³ximo nÃ­vel** â€” Ã© gestÃ£o de gente com outro nome; como agentes de cÃ³digo jÃ¡ fazem isso (modo plano, CLAUDE.md, testes, modos de permissÃ£o, hooks); auditar um agente existente; Pessoas + Processos + Agentes na organizaÃ§Ã£o.
+1. **A virada** ê¢â¬â da IA-ferramenta êÂ  IA-equipe; o humano vira gestor; o que êÂ© marketing e o que fica (filtro de relatêÂ³rios).
+2. **Os 7 princêÂ­pios na prêÂ¡tica** ê¢â¬â um mêÂ³dulo por princêÂ­pio, cada um termina preenchendo a pergunta correspondente na Ficha do Agente com um caso da galeria.
+3. **Autonomia e supervisêÂ£o** ê¢â¬â a escada N0ê¢â¬âN4 e a regra de cêÂ¡lculo; subir de nêÂ­vel com evidêÂªncia; checklist diêÂ¡rio/semanal/mensal; registro de falhas.
+4. **O segredo e o prêÂ³ximo nêÂ­vel** ê¢â¬â êÂ© gestêÂ£o de gente com outro nome; como agentes de cêÂ³digo jêÂ¡ fazem isso (modo plano, CLAUDE.md, testes, modos de permissêÂ£o, hooks); auditar um agente existente; Pessoas + Processos + Agentes na organizaêÂ§êÂ£o.
 
-Projeto final: montar a ficha de uma tarefa real do prÃ³prio aluno, rodar os 3 testes e trazer 1 semana de registro de supervisÃ£o.
+Projeto final: montar a ficha de uma tarefa real do prêÂ³prio aluno, rodar os 3 testes e trazer 1 semana de registro de supervisêÂ£o.
