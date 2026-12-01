@@ -1,25 +1,26 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>7 Principios de la GestiêÂ³n de Agentes de IA ê¢â¬â explicado de forma directa</title>
 <meta name="description" content="Los 7 principios de la gestiêÂ³n de agentes de IA en lenguaje directo: intenciêÂ³n, contexto, datos, criterio de êÂ©xito, autonomêÂ­a con lêÂ­mites, observaciêÂ³n y supervisiêÂ³n humana ê¢â¬â y cêÂ³mo aplicarlos en 5 minutos.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-7pa/
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-7pa/
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-7pa/
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -44,7 +45,7 @@
   .lang{display:inline-flex;gap:2px;font-family:Sora;font-size:.78rem}
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(226,162,59,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:980px){nav .links a.sec{display:none}}
   @media(max-width:560px){nav .brand .nm{display:none} nav .links .btn{display:none}}
@@ -80,7 +81,7 @@
   pre{background:#0a0a0e;border:1px solid var(--line);border-radius:12px;padding:16px 18px;overflow:auto;font:.84rem/1.6 "JetBrains Mono",monospace;color:#d6d6e0;white-space:pre-wrap}
   pre .c{color:#6f6f7c} pre .k{color:var(--amb2)}
   .step{display:grid;grid-template-columns:46px 1fr;gap:16px;margin-bottom:26px}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .phase{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}
@@ -133,7 +134,7 @@
         <a class="btn ghost" href="#oque">Entenderlo en 5 minutos</a>
       </div>
     </div>
-    <figure><img src="../assets/banner.jpg" alt="Ficha del Agente: 7 preguntas, tu agente de IA listo y bien gestionado"></figure>
+    <figure><img src="../../capa/capa.png" alt="Ficha del Agente: 7 preguntas, tu agente de IA listo y bien gestionado"></figure>
   </div>
 </header>
 
@@ -255,14 +256,14 @@ sin mi aprobaciêÂ³n explêÂ­cita. MuêÂ©strame siempre antes y espe
       <h2>Al final, êÂ¿quêÂ© son estos textos?</h2>
       <p>Hay una lectura detrêÂ¡s del informe, del anêÂ¡lisis y de la infografêÂ­a, y cambia cêÂ³mo ves todo esto. Spoiler: probablemente ya practicas al menos 5 de los 7 principios, solo que con otro nombre.</p>
     </div>
-    <a class="btn" href="https://linnoff88-dev.github.io/ el secreto ê¢â â</a>
+    <a class="btn" href="https://linnoff88-dev.github.io/arckhe-7pa/ el secreto ê¢â â</a>
   </div>
 </div></section>
 
 <section id="roadmap"><div class="wrap">
   <span class="chip">Fuentes y prêÂ³ximos pasos</span>
   <h2>De dêÂ³nde viene y hacia dêÂ³nde va</h2>
-  <p class="sub">El material original estêÂ¡ en el repositorio: <a href="https://github.com/linnoff88-dev/7pa/tree/main/conteudo">informe, anêÂ¡lisis y los 7 principios</a>.</p>
+  <p class="sub">El material original estêÂ¡ en el repositorio: <a href="https://github.com/linnoff88-dev/arckhe-7pa/tree/main/conteudo">informe, anêÂ¡lisis y los 7 principios</a>.</p>
   <div class="phase"><div class="tag">Ahora</div><div class="d"><strong>Ficha del Agente + esta guêÂ­a</strong><span>7 preguntas, nivel calculado, instrucciêÂ³n lista, 3 pruebas, checklist. En portuguêÂ©s, inglêÂ©s y espaêÂ±ol.</span></div></div>
   <div class="phase"><div class="tag">Ahora</div><div class="d"><strong><a href="../../galeria/es/">GalerêÂ­a con 10 fichas listas</a> + skill <code>/ficha-agente</code></strong><span>10 êÂ¡reas, del N0 al N4, listas para abrir y ajustar. Y, para quien usa Claude Code, la skill que hace la entrevista, escribe el AGENTE.md y audita un agente que ya existe.</span></div></div>
   <div class="phase"><div class="tag">A continuaciêÂ³n</div><div class="d"><strong>Curso completo y videos</strong><span>Un curso por rutas sobre gestiêÂ³n de agentes, un reel corto y un video explicativo. DespuêÂ©s, la auditorêÂ­a de agentes tambiêÂ©n en la versiêÂ³n web.</span></div></div>
@@ -272,7 +273,7 @@ sin mi aprobaciêÂ³n explêÂ­cita. MuêÂ©strame siempre antes y espe
   <div class="wrap">
     <div class="pill">HTML estêÂ¡tico</div><div class="pill">Funciona en el navegador</div><div class="pill">Sin inicio de sesiêÂ³n</div><div class="pill">PT êÂ· EN êÂ· ES</div>
     <p style="margin-top:18px">7 Principios de la GestiêÂ³n de Agentes de IA êÂ·
-      <a href="https://github.com/linnoff88-dev/7pa">github.com/linnoff88-dev/7pa</a> êÂ·
+      <a href="https://github.com/linnoff88-dev/arckhe-7pa">github.com/linnoff88-dev/arckhe-7pa</a> êÂ·
       <a href="https://ARCKHê AI">ARCKHê AI</a></p>
   </div>
 </footer>

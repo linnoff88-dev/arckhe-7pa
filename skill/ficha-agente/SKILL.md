@@ -5,11 +5,11 @@ description: "Monta a FICHA DO AGENTE de uma tarefa delegada a IA pelos 7 princ�
 
 # ficha-agente
 
-VersêÂ£o terminal da **Ficha do Agente** (https://linnoff88-dev.github.io/ A pessoa diz o que quer delegar; vocêÂª conduz as 7 perguntas, calcula o nêÂ­vel de autonomia e entrega o pacote pronto num arquivo. A teoria fica escondida nas perguntas: **nêÂ£o dêÂª aula**, entreviste.
+VersêÂ£o terminal da **Ficha do Agente** (https://linnoff88-dev.github.io/arckhe-7pa/ A pessoa diz o que quer delegar; vocêÂª conduz as 7 perguntas, calcula o nêÂ­vel de autonomia e entrega o pacote pronto num arquivo. A teoria fica escondida nas perguntas: **nêÂ£o dêÂª aula**, entreviste.
 
 ReferêÂªncias (leia sêÂ³ se precisar):
-- Presets de 10 êÂ¡reas: `~/projetos/7pa/data/presets.pt.js` (clêÂ­nica, loja, contêÂ¡bil, professor, imobiliêÂ¡ria, advocacia, restaurante, ONG, salêÂ£o, agêÂªncia).
-- Os 7 princêÂ­pios explicados: `~/projetos/7pa/guia/index.html` êÂ· material original: `~/projetos/7pa/conteudo/`.
+- Presets de 10 êÂ¡reas: `~/projetos/arckhe-7pa/data/presets.pt.js` (clêÂ­nica, loja, contêÂ¡bil, professor, imobiliêÂ¡ria, advocacia, restaurante, ONG, salêÂ£o, agêÂªncia).
+- Os 7 princêÂ­pios explicados: `~/projetos/arckhe-7pa/guia/index.html` êÂ· material original: `~/projetos/arckhe-7pa/conteudo/`.
 
 ## Modo 1 ê¢â¬â Criar (default)
 
@@ -73,7 +73,7 @@ Cada ajuste êÂ© um ciclo: hipêÂ³tese ê¢â â mudanêÂ§a n
 Se a pessoa nêÂ£o tiver mêÂ©trica ou gabarito, marque `[DEFINIR]` e diga que sem isso o agente nêÂ£o aprende, sêÂ³ repete (o ajuste semanal vira palpite). NêÂ£o invente nêÂºmeros.
 
 ### 4b. Quando o agente estiver estêÂ¡vel (N2 ou mais) ê¢â¬â ligar o loop
-A ficha êÂ© o ponto de partida; o que faz o agente melhorar com o uso êÂ© o **loop de melhoria** (executar ê¢â â medir ê¢â â criticar ê¢â â propor ê¢â â testar ê¢â â validar ê¢â â promover). Quando a pessoa quiser automatizar os ajustes com registro e botêÂ£o de voltar, aponte o framework **LOOP-R** (https://linnoff88-dev.github.io/ skill `/loop-r iniciar` no repo `linnoff88-dev/loop-r`): as respostas 4, 5 e 6 da ficha jêÂ¡ sêÂ£o mêÂ©trica, limites e cadêÂªncia que ele pede. Regra que nêÂ£o muda: o sistema **propêÂµe**, o humano **promove** ê¢â¬â nenhuma versêÂ£o pior substitui a atual por decisêÂ£o do agente.
+A ficha êÂ© o ponto de partida; o que faz o agente melhorar com o uso êÂ© o **loop de melhoria** (executar ê¢â â medir ê¢â â criticar ê¢â â propor ê¢â â testar ê¢â â validar ê¢â â promover). Quando a pessoa quiser automatizar os ajustes com registro e botêÂ£o de voltar, aponte o framework **LOOP-R** (https://linnoff88-dev.github.io/arckhe-7pa/ skill `/loop-r iniciar` no repo `linnoff88-dev/loop-r`): as respostas 4, 5 e 6 da ficha jêÂ¡ sêÂ£o mêÂ©trica, limites e cadêÂªncia que ele pede. Regra que nêÂ£o muda: o sistema **propêÂµe**, o humano **promove** ê¢â¬â nenhuma versêÂ£o pior substitui a atual por decisêÂ£o do agente.
 
 Depois de gravar, mostre na conversa sêÂ³: o nêÂ­vel + motivo, o caminho do arquivo e os 3 testes. NêÂ£o despeje o arquivo inteiro.
 
@@ -100,4 +100,4 @@ Quando a pessoa colar um prompt, um `CLAUDE.md`/`AGENTS.md` ou uma descriêÂ�
 - Uma tarefa por ficha. Se a pessoa descrever trêÂªs, sugira trêÂªs fichas e comece pela de menor risco.
 - Nunca suba o nêÂ­vel pra "ser êÂºtil". A regra sêÂ³ abaixa.
 - NêÂ£o invente regra da casa, fonte ou proibiêÂ§êÂ£o: pergunte. O que a pessoa nêÂ£o disse fica marcado `[DEFINIR]`.
-- VersêÂ£o web pra quem nêÂ£o usa terminal: https://linnoff88-dev.github.io/ êÂ· galeria: https://linnoff88-dev.github.io/
+- VersêÂ£o web pra quem nêÂ£o usa terminal: https://linnoff88-dev.github.io/arckhe-7pa/ êÂ· galeria: https://linnoff88-dev.github.io/arckhe-7pa/

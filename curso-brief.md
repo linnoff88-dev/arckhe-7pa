@@ -8,7 +8,7 @@ Material-fonte (tudo neste repo):
 - `~/projetos/7pa-segredo/index.html` ê¢â¬â as 5 revelaêÂ§êÂµes (3 camadas, gestêÂ£o de gente, agentes de cêÂ³digo, clareza, ciclo)
 - `data/presets.pt.js` ê¢â¬â 10 fichas prontas por êÂ¡rea (casos prêÂ¡ticos, N0 a N4)
 - `skill/ficha-agente/SKILL.md` ê¢â¬â regra do nêÂ­vel, modo auditoria, mapeamento pra modos de permissêÂ£o
-- Ferramenta pra usar nos exercêÂ­cios: https://linnoff88-dev.github.io/ êÂ· galeria: https://linnoff88-dev.github.io/
+- Ferramenta pra usar nos exercêÂ­cios: https://linnoff88-dev.github.io/arckhe-7pa/ êÂ· galeria: https://linnoff88-dev.github.io/arckhe-7pa/
 
 Proposta de trilhas (ajustar no /formato-curso-v2):
 1. **A virada** ê¢â¬â da IA-ferramenta êÂ  IA-equipe; o humano vira gestor; o que êÂ© marketing e o que fica (filtro de relatêÂ³rios).
