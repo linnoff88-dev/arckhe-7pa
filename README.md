@@ -137,4 +137,4 @@ Nada é enviado a servidor: as respostas ficam só no navegador de quem usa.
 
 ---
 
-[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-7pa) · [ARCKHÉ AI.PRO](https://linnoff88-dev.github.io/arckhe-7pa)
+[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-7pa) · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-7pa)
