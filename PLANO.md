@@ -46,15 +46,15 @@ Regra do nêÂ­vel (no MVP, 4 linhas de lêÂ³gica): dinheiro ou irrevers�
 
 ## 4. Formatos e canais
 
-**Carro-chefe: UMA pêÂ¡gina web (GitHub Pages, `linnoff88-dev/7pa`, dark êÂ¢mbar ARCKHê).** 7 perguntas ê¢â â ficha gerada na hora, no navegador, sem login, sem custo, sem IA obrigatêÂ³ria (template + presets). BotêÂµes: *Copiar Prompt do Agente*, *Copiar Ficha*, *Imprimir checklist*. BotêÂ£o extra "Refinar com IA" copia um prompt-entrevistador pra quem prefere conversar com o ChatGPT.
+**Carro-chefe: UMA pêÂ¡gina web (GitHub Pages, `linnoff88-dev/7pa`, dark êÂ¢mbar ARCKHÉ).** 7 perguntas ê¢â â ficha gerada na hora, no navegador, sem login, sem custo, sem IA obrigatêÂ³ria (template + presets). BotêÂµes: *Copiar Prompt do Agente*, *Copiar Ficha*, *Imprimir checklist*. BotêÂ£o extra "Refinar com IA" copia um prompt-entrevistador pra quem prefere conversar com o ChatGPT.
 Por quêÂª: o pêÂºblico usa ChatGPT/Claude no navegador, nêÂ£o terminal; pêÂ¡gina funciona pra todo mundo, pra qualquer IA, êÂ© linkêÂ¡vel do portal, vira card, êÂ© medêÂ­vel. Artifact claude.ai êÂ© êÂ³timo pra protêÂ³tipo mas o pêÂºblico êÂ© majoritariamente ChatGPT ê¢â¬â nêÂ£o pode ser a porta.
 
 Derivados (nesta ordem de valor):
 1. **Prompt-entrevistador "7 Perguntas"** ê¢â¬â texto êÂºnico pra colar no ChatGPT/Claude/Custom GPT. Custa 1 hora, atinge quem sêÂ³ quer conversar.
-2. **Reel 30s** (avatar HeyGen ou reel-edita-ARCKHê): "VocêÂª criou um agente. Quem manda nele? Responde 7 perguntas ê¢â â link na bio."
+2. **Reel 30s** (avatar HeyGen ou reel-edita-ARCKHÉ): "VocêÂª criou um agente. Quem manda nele? Responde 7 perguntas ê¢â â link na bio."
 3. **VêÂ­deo explicativo 3ê¢â¬â4 min** (video-explicativo) mostrando a Dra. Ana preenchendo.
 4. **Curso v5 "GestêÂ£o de Agentes em 7 Perguntas"** (leigo 40+): 7 mêÂ³dulos = 7 perguntas, cada um termina preenchendo a pêÂ¡gina. Entra no portal e no catêÂ¡logo PRO.
-5. **Skill Claude Code `/ficha-agente`** ê¢â¬â mesma lêÂ³gica, pra quem jêÂ¡ opera no terminal (ARCKHê.PRO, Nei, alunos avanêÂ§ados). Gera a ficha como `AGENTE.md` no projeto.
+5. **Skill Claude Code `/ficha-agente`** ê¢â¬â mesma lêÂ³gica, pra quem jêÂ¡ opera no terminal (ARCKHÉ.PRO, Nei, alunos avanêÂ§ados). Gera a ficha como `AGENTE.md` no projeto.
 6. **Galeria de fichas prontas** (10 casos: clêÂ­nica, loja, contabilidade, imobiliêÂ¡ria, escola, advocacia, restaurante, igreja/ONG, consultêÂ³rio, marketing) ê¢â¬â funciona como preset e como SEO/prova social.
 
 ## 5. Roadmap em 3 fases
