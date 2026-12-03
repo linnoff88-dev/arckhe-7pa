@@ -54,7 +54,7 @@ Derivados (nesta ordem de valor):
 2. **Reel 30s** (avatar HeyGen ou reel-edita-ARCKHÉ): "VocêÂª criou um agente. Quem manda nele? Responde 7 perguntas ê¢â â link na bio."
 3. **VêÂ­deo explicativo 3ê¢â¬â4 min** (video-explicativo) mostrando a Dra. Ana preenchendo.
 4. **Curso v5 "GestêÂ£o de Agentes em 7 Perguntas"** (leigo 40+): 7 mêÂ³dulos = 7 perguntas, cada um termina preenchendo a pêÂ¡gina. Entra no portal e no catêÂ¡logo PRO.
-5. **Skill Claude Code `/ficha-agente`** ê¢â¬â mesma lêÂ³gica, pra quem jêÂ¡ opera no terminal (ARCKHÉ.PRO, Nei, alunos avanêÂ§ados). Gera a ficha como `AGENTE.md` no projeto.
+5. **Skill Claude Code `/ficha-agente`** ê¢â¬â mesma lêÂ³gica, pra quem jêÂ¡ opera no terminal (ARCKHÉ AI, Nei, alunos avanêÂ§ados). Gera a ficha como `AGENTE.md` no projeto.
 6. **Galeria de fichas prontas** (10 casos: clêÂ­nica, loja, contabilidade, imobiliêÂ¡ria, escola, advocacia, restaurante, igreja/ONG, consultêÂ³rio, marketing) ê¢â¬â funciona como preset e como SEO/prova social.
 
 ## 5. Roadmap em 3 fases
