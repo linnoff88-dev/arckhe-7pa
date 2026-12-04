@@ -10,7 +10,7 @@
 | 🧭 **Ficha do Agente** (a ferramenta) | [abrir](https://linnoff88-dev.github.io/arckhe-7pa/) | [open](https://linnoff88-dev.github.io/arckhe-7pa/en/) | [abrir](https://linnoff88-dev.github.io/arckhe-7pa/es/) |
 | 📚 **Galeria** (10 fichas prontas) | [ver](https://linnoff88-dev.github.io/arckhe-7pa/galeria/) | [view](https://linnoff88-dev.github.io/arckhe-7pa/galeria/en/) | [ver](https://linnoff88-dev.github.io/arckhe-7pa/galeria/es/) |
 | 📖 **Guia** (o conteúdo explicado) | [ler](https://linnoff88-dev.github.io/arckhe-7pa/guia/) | [read](https://linnoff88-dev.github.io/arckhe-7pa/guia/en/) | [leer](https://linnoff88-dev.github.io/arckhe-7pa/guia/es/) |
-| 🔓 **O segredo revelado** | [revelar](https://linnoff88-dev.github.io/arckhe-7pa/7pa-segredo/) | [reveal](https://linnoff88-dev.github.io/arckhe-7pa/7pa-segredo/en/) | [revelar](https://linnoff88-dev.github.io/arckhe-7pa/7pa-segredo/es/) |
+| 🔓 **O segredo revelado** | [revelar](https://linnoff88-dev.github.io/arckhe-7pa/) | [reveal](https://linnoff88-dev.github.io/arckhe-7pa/en/) | [revelar](https://linnoff88-dev.github.io/arckhe-7pa/es/) |
 
 ## 📖 Guia de uso
 
@@ -113,7 +113,7 @@ ln -s "$PWD/arckhe-7pa/skill/ficha-agente" ~/.claude/skills/ficha-agente
 
 ### 🔓 O segredo
 
-Afinal, o que são esses textos? Tem uma leitura por trás do relatório, da análise e do infográfico, e ela muda tudo. → **[https://linnoff88-dev.github.io/arckhe-7pa/7pa-segredo](https://linnoff88-dev.github.io/arckhe-7pa/7pa-segredo/)**
+Afinal, o que são esses textos? Tem uma leitura por trás do relatório, da análise e do infográfico, e ela muda tudo. → **[https://linnoff88-dev.github.io/arckhe-7pa/7pa-segredo](https://linnoff88-dev.github.io/arckhe-7pa/)**
 
 ---
 
