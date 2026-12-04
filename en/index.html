@@ -109,7 +109,7 @@
 <body>
 
 <nav><div class="wrap">
-  <a class="brand" href="#top">ðŸ§­ <span class="nm">Agent Sheet</span></a>
+  <a class="brand" href="#top">🧭 <span class="nm">Agent Sheet</span></a>
   <span class="sep">|</span>
   <span class="clubpro">
     <a class="ARCKHÉ" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener">ARCKHÉ AI</a>
@@ -127,7 +127,7 @@
 </div></nav>
 
 <header class="hero" id="top"><div class="wrap">
-  <span class="chip">The 7 principles of agent management Â· in practice</span>
+  <span class="chip">The 7 principles of agent management · in practice</span>
   <h1>Answer 7 questions.<br>Your AI agent comes out <span class="amb">ready</span>.</h1>
   <p>You don't need to study theory. Say what you want to hand off to AI, the way you'd brief a new employee, and get back the ready-to-use instruction, the right freedom level, the tests and the checklist to keep track.</p>
   <div class="presets" id="presets">
@@ -137,9 +137,9 @@
 
 <main class="wrap">
   <div class="how">
-    <div><b>1 Â· Answer</b>7 simple questions, one screen at a time. About 5 minutes.</div>
-    <div><b>2 Â· Get</b>Sheet, ready instruction, calculated autonomy level, tests and checklist.</div>
-    <div><b>3 Â· Use</b>Paste the instruction into ChatGPT, Claude or Gemini. Run the tests before trusting it.</div>
+    <div><b>1 · Answer</b>7 simple questions, one screen at a time. About 5 minutes.</div>
+    <div><b>2 · Get</b>Sheet, ready instruction, calculated autonomy level, tests and checklist.</div>
+    <div><b>3 · Use</b>Paste the instruction into ChatGPT, Claude or Gemini. Run the tests before trusting it.</div>
   </div>
 
   <div class="prog" id="prog"></div>
@@ -151,17 +151,17 @@
     <div class="tabs" id="tabs"></div>
     <div id="panes"></div>
     <div class="acts">
-      <button class="btn" id="copyBtn">ðŸ“‹ Copy this tab</button>
-      <button class="btn ghost" id="refineBtn" title="Copies a request for ChatGPT/Claude to improve your sheet">âœ¨ Refine with AI</button>
-      <button class="btn ghost" id="printBtn">ðŸ–¨ï¸ Print everything</button>
-      <button class="btn ghost" id="editBtn">âœï¸ Go back and adjust</button>
-      <button class="btn ghost" id="resetBtn">â†º Start another</button>
+      <button class="btn" id="copyBtn">📋 Copy this tab</button>
+      <button class="btn ghost" id="refineBtn" title="Copies a request for ChatGPT/Claude to improve your sheet">✨ Refine with AI</button>
+      <button class="btn ghost" id="printBtn">🖨️ Print everything</button>
+      <button class="btn ghost" id="editBtn">✏️ Go back and adjust</button>
+      <button class="btn ghost" id="resetBtn">↺ Start another</button>
     </div>
   </div>
 </main>
 
 <footer><div class="wrap">
-  Agent Sheet Â· based on the <a href="../guia/en/">7 Principles of AI Agent Management</a> Â· runs 100% in your browser, nothing is sent Â·
+  Agent Sheet · based on the <a href="../guia/en/">7 Principles of AI Agent Management</a> · runs 100% in your browser, nothing is sent ·
   <a href="https://linnoff88-dev.github.io/arckhe-ai/">ARCKHÉ AI</a>
 </div></footer>
 
@@ -175,8 +175,8 @@ var KEY='7pa-ficha-v1-en', TKEY='7pa-theme';
 
 /* ---------- theme ---------- */
 var b=document.body, t=document.getElementById('themeToggle');
-try{ if(localStorage.getItem(TKEY)==='light'){ b.classList.add('light'); t.textContent='â˜€ï¸'; } }catch(e){}
-t.addEventListener('click',function(){ var l=b.classList.toggle('light'); t.textContent=l?'â˜€ï¸':'ðŸŒ™'; try{localStorage.setItem(TKEY,l?'light':'dark');}catch(e){} });
+try{ if(localStorage.getItem(TKEY)==='light'){ b.classList.add('light'); t.textContent='â˜€️'; } }catch(e){}
+t.addEventListener('click',function(){ var l=b.classList.toggle('light'); t.textContent=l?'â˜€️':'ðŸŒ™'; try{localStorage.setItem(TKEY,l?'light':'dark');}catch(e){} });
 
 /* ---------- the 7 questions ---------- */
 var STEPS=[
@@ -247,11 +247,11 @@ ORDER.slice(0,4).forEach(function(k){
   bt.onclick=function(){ loadPreset(k); render(); $('prog').scrollIntoView({behavior:'smooth'}); };
   pw.appendChild(bt);
 });
-var gal=document.createElement('a'); gal.href='../galeria/en/'; gal.className='galink'; gal.textContent='ðŸ“š +'+Math.max(0,ORDER.length-4)+' in the gallery';
+var gal=document.createElement('a'); gal.href='../galeria/en/'; gal.className='galink'; gal.textContent='📚 +'+Math.max(0,ORDER.length-4)+' in the gallery';
 pw.appendChild(gal);
 var qp=(location.search.match(/[?&]preset=([a-z]+)/)||[])[1];
 if(qp&&PRESETS[qp]){ loadPreset(qp); try{history.replaceState(null,'',location.pathname);}catch(e){} setTimeout(function(){ $('prog').scrollIntoView({behavior:'smooth'}); },200); }
-var blank=document.createElement('button'); blank.textContent='âœï¸ Blank';
+var blank=document.createElement('button'); blank.textContent='✍️ Blank';
 blank.onclick=function(){ st={step:0,d:{},preset:null}; save(); render(); $('prog').scrollIntoView({behavior:'smooth'}); };
 pw.appendChild(blank);
 
@@ -263,7 +263,7 @@ function render(){
     it.className=i===st.step?'cur':(i<st.step?'done':''); (function(j){ it.onclick=function(){ st.step=j; save(); render(); }; })(i); pg.appendChild(it); }
   if(st.step>=STEPS.length){ $('wizard').style.display='none'; $('result').style.display='block'; buildResult(); return; }
   $('wizard').style.display='block'; $('result').style.display='none';
-  var s=STEPS[st.step], h='<div class="panel"><div class="ptag">Question '+(st.step+1)+' of 7 Â· <span class="amb">'+s.n+'</span></div><h2>'+esc(s.q)+'</h2><p class="why">'+esc(s.why)+'</p>';
+  var s=STEPS[st.step], h='<div class="panel"><div class="ptag">Question '+(st.step+1)+' of 7 · <span class="amb">'+s.n+'</span></div><h2>'+esc(s.q)+'</h2><p class="why">'+esc(s.why)+'</p>';
   s.f.forEach(function(f){
     h+='<label>'+esc(f.l)+(f.h?'<small>'+esc(f.h)+'</small>':'')+'</label>';
     if(f.radio){ h+='<div class="opts">'+f.radio.map(function(o){ return '<label class="opt"><input type="radio" name="'+f.k+'" value="'+o[0]+'"'+(st.d[f.k]===o[0]?' checked':'')+'><div><b>'+o[1]+'</b><span>'+o[2]+'</span></div></label>'; }).join('')+'</div>'; }
@@ -272,7 +272,7 @@ function render(){
     else { h+='<input type="text" data-k="'+f.k+'" placeholder="'+esc(f.ph)+'" value="'+esc(st.d[f.k]||'')+'">'; }
   });
   h+='<div class="princ"><b>Principle '+(st.step+1)+':</b> '+esc(s.princ)+'</div>';
-  h+='<div class="nav2"><button class="btn ghost" id="bk"'+(st.step===0?' disabled':'')+'>â† Back</button><button class="btn" id="nx">'+(st.step===STEPS.length-1?'Generate my sheet âœ¨':'Next â†’')+'</button></div></div>';
+  h+='<div class="nav2"><button class="btn ghost" id="bk"'+(st.step===0?' disabled':'')+'>← Back</button><button class="btn" id="nx">'+(st.step===STEPS.length-1?'Generate my sheet ✨':'Next →')+'</button></div></div>';
   var w=$('wizard'); w.innerHTML=h;
   [].forEach.call(w.querySelectorAll('[data-k]'),function(el){ el.addEventListener('input',function(){ st.d[el.dataset.k]=el.value; save(); }); });
   [].forEach.call(w.querySelectorAll('input[type=radio]'),function(el){ el.addEventListener('change',function(){ st.d[el.name]=el.value; save(); }); });
@@ -317,7 +317,7 @@ function modeLine(n){
 }
 
 /* ---------- generate the package ---------- */
-var TABS=[['ficha','ðŸ“„ Sheet'],['prompt','ðŸ¤– Ready instruction'],['testes','ðŸ§ª 3 tests'],['check','âœ… Checklist']];
+var TABS=[['ficha','📄 Sheet'],['prompt','🤖 Ready instruction'],['testes','🧪 3 tests'],['check','✅ Checklist']];
 var curTab='ficha', TXT={};
 
 function buildResult(){
@@ -332,7 +332,7 @@ function buildResult(){
     '2. HOUSE RULES (context)\n'+ul(regras)+'\nTone: '+v('tom','polite and direct')+'\n\n'+
     '3. SOURCE OF TRUTH (data)\nCounts: '+v('fonte','(NOT DEFINED â€” define before turning this on)')+'\nDoesn\'t count: '+v('naovale','â€”')+'\nIf missing or odd: '+v('faltando','let me know and never make anything up')+'\n\n'+
     '4. SUCCESS (criteria)\n'+v('sucesso','(define)')+'\nDeadline: '+v('prazo','â€”')+'\n\n'+
-    '5. AUTONOMY â€” '+LEVELS[L.n][0]+' Â· '+LEVELS[L.n][1]+'\n'+L.motivos.join(' ')+'\nNever do alone:\n'+ul(proib)+'\n'+L.subir+'\n\n'+
+    '5. AUTONOMY â€” '+LEVELS[L.n][0]+' · '+LEVELS[L.n][1]+'\n'+L.motivos.join(' ')+'\nNever do alone:\n'+ul(proib)+'\n'+L.subir+'\n\n'+
     '6. REPORT (observation)\n'+v('relatorio','results and errors')+'\nWhen: '+v('quandorel','at the end of each run')+'\n\n'+
     '7. SUPERVISION\nCall me right away when:\n'+ul(cham)+'\nReview: '+v('revisao','every week, 10 minutes');
 
@@ -357,7 +357,7 @@ function buildResult(){
 
   TXT.check='SUPERVISION CHECKLIST â€” '+nome+'\n\n'+
     'BEFORE TURNING IT ON\nâ˜ The 3 tests passed\nâ˜ The official source is up to date\nâ˜ Everyone knows there\'s an agent doing this\n\n'+
-    'EVERY DAY (2 minutes)\nâ˜ Read the report ('+v('quandorel','at the end of the day')+')\nâ˜ Handled the cases where it called me\nâ˜ Any errors? Noted in one line: date Â· what happened Â· the smallest fix\n\n'+
+    'EVERY DAY (2 minutes)\nâ˜ Read the report ('+v('quandorel','at the end of the day')+')\nâ˜ Handled the cases where it called me\nâ˜ Any errors? Noted in one line: date · what happened · the smallest fix\n\n'+
     'EVERY WEEK â€” '+v('revisao','10 minutes')+'\nâ˜ Reread the errors logged this week\nâ˜ Adjusted ONE rule in the sheet (no more than one)\nâ˜ Was the success criterion met?\n\n'+
     'EVERY MONTH\nâ˜ Is level '+LEVELS[L.n][0]+' still right? '+L.subir+'\nâ˜ Is the task still the same? If it changed, redo the sheet.\n\n'+
     'Remember: autonomy grows with evidence. When in doubt, drop a level.';
