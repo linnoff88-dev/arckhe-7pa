@@ -1,29 +1,29 @@
-# Os 7 Princípios da Gestêo de Agentes de IA
+# Os 7 Princípios da Gestão de Agentes de IA
 
-## Introduçêo
+## Introdução
 
 À medida que agentes de IA ganham capacidade de executar tarefas, acessar ferramentas, manipular dados e tomar decisões operacionais, surge uma nova necessidade: aprender a gerenciá-los.
 
 Criar agentes é apenas o começo.
 
-O desafio passa a ser definir como eles recebem objetivos, contexto, autonomia, critérios, supervisêo e feedback.
+O desafio passa a ser definir como eles recebem objetivos, contexto, autonomia, critérios, supervisão e feedback.
 
 A partir da análise, podemos organizar essa nova disciplina em sete princípios.
 
 ---
 
-## 1. Intençêo
+## 1. Intenção
 
 Todo agente precisa compreender claramente o objetivo.
 
-A intençêo define:
+A intenção define:
 
 - o que precisa ser alcançado;
 - por que aquilo importa;
 - quais prioridades existem;
 - qual resultado é esperado.
 
-Sem intençêo clara, mesmo um modelo poderoso pode executar a tarefa errada com eficiência.
+Sem intenção clara, mesmo um modelo poderoso pode executar a tarefa errada com eficiência.
 
 **Princípio:** antes de delegar uma tarefa, defina claramente o propósito.
 
@@ -44,11 +44,11 @@ Contexto pode incluir:
 - informações do projeto;
 - estado atual do processo.
 
-Mais contexto nêo significa necessariamente melhor resultado.
+Mais contexto não significa necessariamente melhor resultado.
 
 O objetivo é entregar o contexto certo.
 
-**Princípio:** fornecer o menor contexto capaz de produzir a melhor decisêo.
+**Princípio:** fornecer o menor contexto capaz de produzir a melhor decisão.
 
 ---
 
@@ -62,7 +62,7 @@ Se os dados forem incorretos, incompletos ou conflitantes, o agente poderá prod
 
 - fontes oficiais;
 - consistência;
-- atualizaçêo;
+- atualização;
 - rastreabilidade;
 - fonte de verdade.
 
@@ -78,19 +78,19 @@ Isso significa definir:
 
 - métricas;
 - qualidade esperada;
-- condições de aceitaçêo;
+- condições de aceitação;
 - limites;
-- definiçêo de concluído.
+- definição de concluído.
 
 Sem critérios, o agente pode terminar uma tarefa sem realmente resolver o problema.
 
-**Princípio:** toda delegaçêo precisa de uma definiçêo clara de sucesso.
+**Princípio:** toda delegação precisa de uma definição clara de sucesso.
 
 ---
 
 ## 5. Autonomia com limites
 
-Nem todo agente deve possuir a mesma liberdade de açêo.
+Nem todo agente deve possuir a mesma liberdade de ação.
 
 A autonomia pode evoluir por níveis.
 
@@ -108,9 +108,9 @@ Quanto maior a autonomia, maior deve ser a estrutura de controle.
 
 ---
 
-## 6. Observaçêo e avaliaçêo
+## 6. Observação e avaliação
 
-Nêo basta executar.
+Não basta executar.
 
 É necessário observar o comportamento do agente.
 
@@ -124,15 +124,15 @@ O sistema precisa registrar e analisar:
 - falhas;
 - qualidade.
 
-A execuçêo gera evidência.
+A execução gera evidência.
 
 A evidência gera aprendizado.
 
-**Princípio:** aquilo que nêo é observado nêo pode ser melhorado.
+**Princípio:** aquilo que não é observado não pode ser melhorado.
 
 ---
 
-## 7. Supervisêo humana
+## 7. Supervisão humana
 
 A IA pode executar, analisar e decidir dentro de determinados limites.
 
@@ -147,17 +147,17 @@ Pessoas precisam:
 - decidir exceções;
 - evoluir processos.
 
-O humano deixa de executar todas as tarefas e passa a assumir uma funçêo de gestêo.
+O humano deixa de executar todas as tarefas e passa a assumir uma função de gestão.
 
-**Princípio:** agentes ampliam a capacidade humana; nêo eliminam a necessidade de julgamento.
+**Princípio:** agentes ampliam a capacidade humana; não eliminam a necessidade de julgamento.
 
 ---
 
-# O novo modelo de gestêo
+# O novo modelo de gestão
 
 Os sete princípios podem ser vistos como um fluxo:
 
-**INTENÇêO**
+**INTENÇÃO**
 
 ↓
 
@@ -177,24 +177,24 @@ Os sete princípios podem ser vistos como um fluxo:
 
 ↓
 
-**OBSERVAÇêO**
+**OBSERVAÇÃO**
 
 ↓
 
-**SUPERVISêO E EVOLUÇêO**
+**SUPERVISÃO E EVOLUÇÃO**
 
 Esse ciclo transforma agentes isolados em um sistema operacional de trabalho.
 
-## Conclusêo
+## Conclusão
 
-A próxima etapa da IA nêo será apenas criar agentes.
+A próxima etapa da IA não será apenas criar agentes.
 
 Será aprender a gerenciá-los.
 
-Empresas precisarêo administrar três dimensões simultaneamente:
+Empresas precisarão administrar três dimensões simultaneamente:
 
 **PESSOAS + PROCESSOS + AGENTES**
 
-A capacidade de coordenar essas três dimensões poderá se tornar uma das principais competências de gestêo nos próximos anos.
+A capacidade de coordenar essas três dimensões poderá se tornar uma das principais competências de gestão nos próximos anos.
 
-> **Nêo basta criar agentes. É preciso gerenciá-los.**
+> **Não basta criar agentes. É preciso gerenciá-los.**
