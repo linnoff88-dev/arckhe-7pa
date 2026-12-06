@@ -113,7 +113,7 @@ ln -s "$PWD/arckhe-7pa/skill/ficha-agente" ~/.claude/skills/ficha-agente
 
 ### 🔓 O segredo
 
-Afinal, o que são esses textos? Tem uma leitura por trás do relatório, da análise e do infográfico, e ela muda tudo. → **[https://linnoff88-dev.github.io/arckhe-7pa/7pa-segredo](https://linnoff88-dev.github.io/arckhe-7pa/)**
+Afinal, o que são esses textos? Tem uma leitura por trás do relatório, da análise e do infográfico, e ela muda tudo. → **[https://linnoff88-dev.github.io/arckhe-7pa/7pa-segredo/](https://linnoff88-dev.github.io/arckhe-7pa/)**
 
 ---
 
@@ -137,4 +137,4 @@ Nada é enviado a servidor: as respostas ficam só no navegador de quem usa.
 
 ---
 
-[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-7pa) · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-7pa)
+[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-7pa/) · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-7pa/)
