@@ -7,10 +7,10 @@
 
 | | Português | English | Español |
 |---|---|---|---|
-| 🧭 **Ficha do Agente** (a ferramenta) | [abrir](https://linnoff88-dev.github.io/arckhe-7pa/) | [open](https://linnoff88-dev.github.io/arckhe-7pa/en/) | [abrir](https://linnoff88-dev.github.io/arckhe-7pa/es/) |
+| 🧭 **Ficha do Agente** (a ferramenta) | [abrir](https://linnoff88-dev.github.io/arckhe-7pa/guia/) | [open](https://linnoff88-dev.github.io/arckhe-7pa/en/) | [abrir](https://linnoff88-dev.github.io/arckhe-7pa/es/) |
 | 📚 **Galeria** (10 fichas prontas) | [ver](https://linnoff88-dev.github.io/arckhe-7pa/galeria/) | [view](https://linnoff88-dev.github.io/arckhe-7pa/galeria/en/) | [ver](https://linnoff88-dev.github.io/arckhe-7pa/galeria/es/) |
 | 📖 **Guia** (o conteúdo explicado) | [ler](https://linnoff88-dev.github.io/arckhe-7pa/guia/) | [read](https://linnoff88-dev.github.io/arckhe-7pa/guia/en/) | [leer](https://linnoff88-dev.github.io/arckhe-7pa/guia/es/) |
-| 🔓 **O segredo revelado** | [revelar](https://linnoff88-dev.github.io/arckhe-7pa/) | [reveal](https://linnoff88-dev.github.io/arckhe-7pa/en/) | [revelar](https://linnoff88-dev.github.io/arckhe-7pa/es/) |
+| 🔓 **O segredo revelado** | [revelar](https://linnoff88-dev.github.io/arckhe-7pa/guia/) | [reveal](https://linnoff88-dev.github.io/arckhe-7pa/en/) | [revelar](https://linnoff88-dev.github.io/arckhe-7pa/es/) |
 
 ## 📖 Guia de uso
 
@@ -70,7 +70,7 @@ A nova disciplina não é "usar IA". É **Gestão de Agentes de IA**.
 
 ### 5. Como aplicar em 5 minutos
 
-1. Abra a **[Ficha do Agente](https://linnoff88-dev.github.io/arckhe-7pa/)** e escolha um exemplo (clínica, loja, escritório contábil, professor) ou comece em branco.
+1. Abra a **[Ficha do Agente](https://linnoff88-dev.github.io/arckhe-7pa/guia/)** e escolha um exemplo (clínica, loja, escritório contábil, professor) ou comece em branco.
 2. Responda as 7 perguntas, uma por tela.
 3. Receba o pacote: **Ficha**, **Instrução pronta** (pra colar no ChatGPT/Claude/Gemini), **3 testes** e **Checklist** de supervisão, com o nível de autonomia calculado.
 4. Rode os 3 testes antes de confiar. Use **✨ Refinar com IA** pra lapidar.
@@ -113,7 +113,7 @@ ln -s "$PWD/arckhe-7pa/skill/ficha-agente" ~/.claude/skills/ficha-agente
 
 ### 🔓 O segredo
 
-Afinal, o que são esses textos? Tem uma leitura por trás do relatório, da análise e do infográfico, e ela muda tudo. → **[https://linnoff88-dev.github.io/arckhe-7pa/7pa-segredo/](https://linnoff88-dev.github.io/arckhe-7pa/)**
+Afinal, o que são esses textos? Tem uma leitura por trás do relatório, da análise e do infográfico, e ela muda tudo. → **[https://linnoff88-dev.github.io/arckhe-7pa/7pa-segredo/](https://linnoff88-dev.github.io/arckhe-7pa/guia/)**
 
 ---
 
@@ -137,4 +137,4 @@ Nada é enviado a servidor: as respostas ficam só no navegador de quem usa.
 
 ---
 
-[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-7pa/) · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-7pa/)
+[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-7pa/guia/) · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-7pa/guia/)
