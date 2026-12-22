@@ -138,3 +138,11 @@ Nada é enviado a servidor: as respostas ficam só no navegador de quem usa.
 ---
 
 [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-7pa/guia/) · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-7pa/guia/)
+
+## Na mesma família (N7)
+
+Outros projetos do núcleo **N7** — 7PA / Governança e gestão de IA:
+
+- [controle-al6](https://linnoff88-dev.github.io/arckhe-controle-al6/guia/)
+- [decisao-que-sobrevive](https://linnoff88-dev.github.io/arckhe-decisao-que-sobrevive/guia/)
+- [gestoria](https://linnoff88-dev.github.io/arckhe-gestoria/guia/)
